@@ -25,6 +25,16 @@ Sıra: zorunlu > önerilen > bilgi. Alan yoksa, bozuksa ya da dosya okunamazsa
 oyun sessizce "güncel" sayar (ağ hatası oyuncuyu durdurmaz; internetsiz
 Alıştırma her zaman çalışır).
 
+Ayrıntılar:
+- Numara değere **eşitse** altında sayılmaz (`targetVersion: 5` → derleme 5 uyarı görmez).
+- `stores.<mağaza>` içindeki boş `updateUrl` (`""`), üstteki dolu adresin yerine
+  geçer: o mağazanın derlemesi kendi mağaza sayfasını açar.
+- Varsayılan mağaza sayfası Google Play'dir. Huawei derlemesi (`STORE=huawei`)
+  için `stores.huawei.updateUrl` alanına `appmarket://details?id=<paket>` yazılır.
+- `versionName` yalnız harf, rakam, nokta, artı ve tire içerebilir (en çok 20
+  karakter); uymayan ad gösterilmez.
+- Adres açılamazsa oyun kendi mağaza sayfasına düşer.
+
 Mağazaya özel örnek (Huawei'de sürüm kodu ve adres farklı):
 
 ```json
