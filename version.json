@@ -4,5 +4,9 @@
     "infoVersion": 1,
     "versionName": "1.0.0",
     "updateUrl": "",
-    "stores": {}
+    "stores": {
+        "huawei": {
+            "updateUrl": "appmarket://details?id=com.sweetland.okey101"
+        }
+    }
 }

@@ -74,3 +74,15 @@ Paket adı değişti, eski paketi yeni sayfaya gönder:
 Oyun sunucusundaki sürüm kapısı ayrıdır (`OKEY_MIN_CLIENT_BUILD`): o, eski
 sürümün masaya oturmasını sunucuda engeller; oyuncuya görünen üç seviye bu
 dosyadan gelir.
+
+## İki mağaza (Google Play ve Huawei AppGallery)
+
+Oyun iki mağazada çıkar; Huawei paketi `stores.huawei` altındaki değerleri kullanır (orada
+olmayan alan üstteki değerden gelir).
+
+- İnceleme günleri farklıdır. Bir mağazanın eşiği (`minVersion`, `targetVersion`, `infoVersion`),
+  yeni sürüm **o mağazada yayına girmeden** yükseltilmez; yoksa oyuncu bulamayacağı bir sürüme
+  zorlanır. Gerekirse Huawei eşikleri `stores.huawei` içinde ayrı tutulur.
+- `stores.huawei.updateUrl` AppGallery sayfasını açar (`appmarket://details?id=com.sweetland.okey101`).
+- Sunucudaki `OKEY_MIN_CLIENT_BUILD` tek sayıdır: ancak yeni sürüm iki mağazada da yayındayken
+  yükseltilir.
