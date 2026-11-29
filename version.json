@@ -6,7 +6,9 @@
     "updateUrl": "",
     "stores": {
         "huawei": {
-            "updateUrl": "appmarket://details?id=com.sweetland.okey101"
+            "updateUrl": "appmarket://details?id=com.sweetland.okey101",
+            "targetVersion": 2,
+            "infoVersion": 2
         }
     }
 }
