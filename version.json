@@ -1,12 +1,15 @@
 {
     "minVersion": 1,
-    "targetVersion": 1,
-    "infoVersion": 1,
-    "versionName": "1.0.0",
+    "targetVersion": 3,
+    "infoVersion": 3,
+    "versionName": "1.1.1",
     "updateUrl": "",
     "stores": {
         "huawei": {
-            "updateUrl": "appmarket://details?id=com.sweetland.okey101"
+            "updateUrl": "appmarket://details?id=com.sweetland.okey101",
+            "targetVersion": 1,
+            "infoVersion": 1,
+            "versionName": "1.0.0"
         }
     }
 }
